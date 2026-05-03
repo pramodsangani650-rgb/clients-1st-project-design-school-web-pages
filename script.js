@@ -1,0 +1,1 @@
+console.log("Vani Vidyalayam School Website Loaded");
